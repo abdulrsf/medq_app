@@ -1,0 +1,50 @@
+disease,icd10,severity,patients_in_sample
+Spontaneous pneumothorax,J93,2,212
+Cluster headache,g44.009,3,429
+Boerhaave,K22.3,2,313
+Spontaneous rib fracture,S22.9,3,118
+GERD,K21,3,517
+HIV (initial infection),B20,3,582
+Anemia,D64.9,4,1042
+Viral pharyngitis,J02.9,4,1245
+Inguinal hernia,K40,3,397
+Myasthenia gravis,G70.0,3,326
+Whooping cough,A37,4,100
+Anaphylaxis,T78.0,1,567
+Epiglottitis,J05.1,2,339
+Guillain-Barré syndrome,G61.0,2,386
+Acute laryngitis,J04.0,4,514
+Croup,J05.0,2,100
+PSVT,I47.1,2,359
+Atrial fibrillation,I48.91,3,394
+Bronchiectasis,J47,3,350
+Allergic sinusitis,J30,4,323
+Chagas,B57,3,170
+Scombroid food poisoning,T61.1,2,340
+Myocarditis,I51.4,2,234
+Larygospasm,J38.5,1,101
+Acute dystonic reactions,G24.02,2,495
+Localized edema,R60.0,4,558
+SLE,M32,4,238
+Tuberculosis,a15,3,303
+Unstable angina,I20.0,2,415
+Stable angina,I20.9,2,353
+Ebola,a98.4,1,90
+Acute otitis media,H66.90,4,525
+Panic attack,f41,5,489
+Bronchospasm / acute asthma exacerbation,J45,3,334
+Bronchitis,j40,4,535
+Acute COPD exacerbation / infection,j44.1,3,313
+Pulmonary embolism,i26,2,562
+URTI,j06.9,5,1307
+Influenza,j11.1,3,542
+Pneumonia,"j17, j18",3,526
+Acute rhinosinusitis,j01,4,282
+Chronic rhinosinusitis,j32,5,410
+Bronchiolitis,j21,3,28
+Pulmonary neoplasm,c34,3,286
+Possible NSTEMI / STEMI,I21,1,444
+Sarcoidosis,d86,4,457
+Pancreatic neoplasm,c25,3,390
+Acute pulmonary edema,J81.0,1,378
+Pericarditis,I30,4,458
