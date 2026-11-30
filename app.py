@@ -72,12 +72,15 @@ def show_predictions():
         st.markdown(f"**{rank}. {disease}**")
         st.write(f"Model-estimated probability: {probability:.1%}")
 
-    severity = severity_map.get(disease)
+        severity = severity_map.get(disease)
 
-    if pd.notna(severity):
-        st.caption(f"Dataset severity code: {int(severity)} / 5")
-    else:
-        st.caption("Dataset severity code: unavailable")
+        if pd.notna(severity):
+            st.caption(
+                f"Dataset severity code: {int(severity)} / 5 "
+                "(1 = most severe)"
+            )
+        else:
+            st.caption("Dataset severity code: unavailable")
 
     st.caption(
         "These estimates apply only to the conditions in the model. "
